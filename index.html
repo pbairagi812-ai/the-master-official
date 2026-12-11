@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE MASTER OFFICIAL</title>
+<meta name="description" content="Welcome to THE MASTER OFFICIAL personal website.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ background:#030712;
+ color:white;
+ font-family:Arial,sans-serif;
+ overflow:hidden;
+}
+
+#intro{
+ position:fixed;
+ inset:0;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ background:radial-gradient(circle,#12254d,#02030a 75%);
+ z-index:10;
+ perspective:1000px;
+ animation:hide 1s ease 5s forwards;
+}
+
+#intro h1{
+ font-size:clamp(30px,9vw,70px);
+ letter-spacing:5px;
+ color:white;
+ text-align:center;
+ text-shadow:
+  1px 1px #00cfff,
+  3px 3px #0088bb,
+  5px 5px #005577,
+  0 0 30px #008cff;
+ animation:master 3s ease forwards;
+}
+
+#intro p{
+ color:#00d9ff;
+ letter-spacing:5px;
+ margin-top:25px;
+ opacity:0;
+ animation:fade 2s ease 2s forwards;
+}
+
+@keyframes master{
+ 0%{opacity:0;transform:translateZ(-600px) rotateY(180deg);filter:blur(15px)}
+ 100%{opacity:1;transform:translateZ(0) rotateY(0);filter:blur(0)}
+}
+
+@keyframes fade{to{opacity:1}}
+@keyframes hide{to{opacity:0;visibility:hidden;pointer-events:none}}
+
+main{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:25px;
+}
+
+h2{
+ font-size:38px;
+ color:#00d9ff;
+ text-shadow:0 0 20px #008cff;
+}
+
+main p{
+ margin:20px 0;
+ color:#cbd5e1;
+}
+
+button{
+ padding:13px 28px;
+ border:1px solid #00d9ff;
+ border-radius:30px;
+ background:transparent;
+ color:white;
+ font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+ <h1>THE MASTER</h1>
+ <p>OFFICIAL</p>
+</div>
+
+<main>
+ <h2>THE MASTER OFFICIAL</h2>
+ <p>Welcome to my personal world.</p>
+ <button onclick="alert('Welcome to THE MASTER OFFICIAL!')">
+  Explore My Website
+ </button>
+</main>
+
+</body>
+</html>
